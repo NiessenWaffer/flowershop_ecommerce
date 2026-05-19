@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\BestSellersController;
 use App\Http\Controllers\CartController;
+use App\Http\Controllers\ContactController;
 use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\LoginController;
@@ -25,7 +26,11 @@ Route::get('/new-arrivals', [NewArrivalsController::class, 'index'])->name('new-
 
 // Best Sellers route
 Route::get('/best-sellers', [BestSellersController::class, 'index'])->name('best-sellers.index');
+Contact routes
+Route::get('/contact', [ContactController::class, 'index'])->name('contact.index');
+Route::post('/contact', [ContactController::class, 'submit'])->name('contact.submit');
 
+// 
 // Search route
 Route::get('/search', [SearchController::class, 'index'])->name('search.index');
 

@@ -34,7 +34,7 @@
                     <li><a href="{{ route('home') }}" class="text-[rgba(245,237,224,0.6)] hover:text-[#f5ede0] transition-colors">Home</a></li>
                     <li><a href="{{ route('products.index') }}" class="text-[rgba(245,237,224,0.6)] hover:text-[#f5ede0] transition-colors">Products</a></li>
                     <li><a href="{{ route('cart.index') }}" class="text-[rgba(245,237,224,0.6)] hover:text-[#f5ede0] transition-colors">Cart</a></li>
-                    <li><a href="#" class="text-[rgba(245,237,224,0.6)] hover:text-[#f5ede0] transition-colors">About Us</a></li>
+                    <li><a href="{{ route('contact.index') }}" class="text-[rgba(245,237,224,0.6)] hover:text-[#f5ede0] transition-colors">About Us</a></li>
                 </ul>
             </div>
 
@@ -53,6 +53,7 @@
             <div>
                 <h3 class="font-serif font-semibold text-[#d4a050] mb-4">Contact</h3>
                 <ul class="space-y-2 text-sm">
+                    <li><a href="{{ route('contact.index') }}" class="text-[rgba(245,237,224,0.6)] hover:text-[#f5ede0] transition-colors">Contact Us</a></li>
                     <li class="text-[rgba(245,237,224,0.6)]">
                         <span class="text-[#d4a050]">Email:</span> hello@blossom.com
                     </li>
